@@ -1,0 +1,103 @@
+:root {
+  color-scheme: light;
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  background: #14110f;
+  color: #f8f1e9;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #302420, #14110f 60%, #0e0b09);
+}
+
+#root {
+  padding: 20px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 20px;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status.allowed {
+  background: rgba(73, 210, 163, 0.2);
+  color: #7ff0c5;
+}
+
+.status.denied {
+  background: rgba(255, 115, 115, 0.2);
+  color: #ff9a9a;
+}
+
+.status.unknown {
+  background: rgba(255, 205, 108, 0.2);
+  color: #ffd38b;
+}
+
+.section {
+  margin-top: 14px;
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.label {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.value {
+  word-break: break-all;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+button {
+  flex: 1;
+  border-radius: 12px;
+  padding: 10px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button.approve {
+  background: #7ff0c5;
+  color: #14110f;
+}
+
+button.reject {
+  background: #ff9a9a;
+  color: #14110f;
+}
+
+.notice {
+  margin-top: 12px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+}

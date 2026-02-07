@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "DeFi Whitelist Guard",
+  "version": "0.1.0",
+  "description": "Intercepts MetaMask transactions and checks contract whitelist.",
+  "action": {
+    "default_title": "DeFi Whitelist Guard"
+  },
+  "options_page": "options.html",
+  "permissions": ["storage", "windows"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["inject.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
